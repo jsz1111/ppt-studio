@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 与图形共创"
+  short_description: "逐页共创与复刻可编辑 PPT，管理页面版本、素材和独立科研图"
+  default_prompt: "使用 $ppt-studio 和我逐步讨论并制作 PPT 或科研图。"
